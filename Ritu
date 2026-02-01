@@ -105,24 +105,22 @@ font-weight: bold;
 
 <div class="card" id="main-card">
 <div id="content">
-<div class="icon">🐱Rugved MVP for me⚽</div>
-<h1>Will you accept your Monthly VIP Pass for all of February? ✨ ???/h1>
+<div class="icon">🐱💕💗</div>
+<h1>Ritu will you be my valentine 😘💝 ????</h1>
 
 <div class="btn-container">
-<button id="yes">GAME ON</button>
-<button id="no">Bench Me</button>
+<button id="yes">Yes</button>
+<button id="no">No</button>
 </div>
 
-<p class="hint">Warning : Side effects include excessive inside jokes. 😂😈</p>
+<p class="hint">"No" seems a bit shy 😈</p>
 </div>
 
-
+// Yaha pe you can write the message you want to write
 
 <div id="success-msg">
-<p class="sweet-text">Happy February 1st! I figured today was the perfect day to let you know that you’re officially the GOAT in my life. It’s a rare thing to find someone where doing absolutely nothing feels like the highlight of my day, but you make the simple moments feel elite.</p>
-<p class="funny-text">Honestly, thank you for enlightening me with all your football knowledge you're basically my personal commentator at this pointand thank you for always listening to my bekar bhankass without complaining. Whether you're lighting up my screen as my favorite notification or just dealing with my chaos, you’re the MVP I can always count on. So,locking you as ‘Favorite Person’ status for the  month . GET LOST !!!
-
-Time up (You are not RM jaha extra time du )</p>
+<p class="sweet-text">Every part of me leans toward you. Your love has wrapped itself around my heart, and I never want to let go.</p>
+<p class="funny-text">I want to eat the Samosa’s and Paratha’s more frequently 💝😘🥹</p>
 </div>
 </div>
 
